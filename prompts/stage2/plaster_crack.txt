@@ -1,0 +1,12 @@
+[options]
+1  the render is parted - a break running through a plaster or earthen wall
+   finish, with no material missing
+2  the edge where a plaster wall meets the ground, a plinth, a stone base,
+   or a floor
+   - an architectural boundary rather than a crack in the plaster
+3  a mark, stain, or colour line on an intact render surface
+   - the surface is not visibly parted or cracked
+4  a dark line caused by shadow, or a boundary between different materials
+   such as timber and plaster
+   - not a crack within a continuous plaster surface
+5  none of these, or it cannot be told from these images

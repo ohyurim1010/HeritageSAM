@@ -1,0 +1,16 @@
+You are given two views of the same traditional East Asian building.
+Image 1: the full photograph, for context.
+Image 2: a closer view of the same place. The candidate region is marked with a cyan bounding box.
+
+{criterion}Choose an option only if you can positively see it.
+If unsure, choose the final option.
+
+Which option best describes the candidate region inside the cyan bounding box?
+
+{options}
+
+Return JSON only:
+{
+"choice":<selected option number>,
+"reason": "<brief visual evidence>"
+}

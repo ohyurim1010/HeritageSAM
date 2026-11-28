@@ -1,0 +1,24 @@
+You are given two views of the same traditional East Asian building.
+Image 1: the full photograph, for context.
+Image 2: a closer view of the same place. The region is outlined in cyan.
+
+Which surface does the outlined region sit on?
+
+A  the face of a timber member itself
+   - a post, beam, bracket, lattice or board
+   - still A if it is painted, dancheong-coloured, greyed or weathered
+B  a plaster, lime or earthen wall face filled in between timber members
+   - includes an infill wall panel, the wall pocket between brackets,
+     and a rendered wall surface
+C  stone, a stone base, brick, roof tile, paving or the ground
+D  something else, or it cannot be determined
+
+If the outlined region lies on a different member from what surrounds it,
+answer for the member the region itself sits on - not for the surroundings.
+
+Return JSON only:
+{
+"surface":"A|B|C|D",
+"member":"<what the region sits on, 2-4 words>",
+"reason": "<brief visual evidence>"
+}

@@ -1,0 +1,38 @@
+# SAM3 LoRA fine-tuning — heritage damage segmentation
+#
+# Only the keys below are read by code/train_sam3_lora_native.py.
+# Optimisation is AdamW at a constant learning rate: no scheduler, no warmup,
+# no gradient accumulation, no gradient clipping, fp32.
+
+lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.1
+  target_modules: ["q_proj","k_proj","v_proj","out_proj","fc1","fc2","qkv","proj"]
+  apply_to_vision_encoder: true
+  apply_to_text_encoder: false
+  apply_to_geometry_encoder: false
+  apply_to_detr_encoder: false
+  apply_to_detr_decoder: false
+  apply_to_mask_decoder: true
+  # -> 134 adapted modules, 4,546,560 trainable params (0.54%)
+
+training:
+  data_dir: "sample_data"
+  batch_size: 2
+  num_workers: 2
+  learning_rate: 5e-5
+  weight_decay: 0.01
+  num_epochs: 40
+  save_every_epochs: 10
+
+  # 3 negatives per image, drawn only from the generic pool below: labels are
+  # non-exhaustive, so an absent category is not evidence of absence (see README).
+  num_negatives: 3
+  include_absent_category_negatives: false
+  generic_negatives: ["car","person","dog","cat","bicycle","bird",
+                      "bottle","phone","chair","table","flower"]
+
+output:
+  output_dir: "outputs/lora_sam3"
+  save_lora_only: true

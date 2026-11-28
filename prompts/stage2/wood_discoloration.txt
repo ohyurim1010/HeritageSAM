@@ -1,0 +1,20 @@
+[criterion]
+Judge only the COLOUR at the marked place. Whether the surface is also
+cracked, split or missing material does not matter - ignore it.
+
+Find the SAME piece of timber elsewhere in Image 1 and compare.
+If you cannot find another part of the same piece to compare with, choose 1.
+
+[options]
+1  a timber surface whose colour departs from the colour this SAME piece of
+   timber has elsewhere
+2  intentional paint, dancheong decoration, or another coloured coating
+   - colour deliberately applied to the timber rather than a change in the
+     wood itself
+3  an apparent colour difference caused by shadow, lighting, or reflection
+   - the timber itself does not show a change in colour
+4  a whole piece of timber, or a whole panel, that is evenly one colour across
+   its visible extent
+   - it simply differs from neighbouring pieces, with no colour change within
+     that piece itself
+5  none of these, or it cannot be told from these images

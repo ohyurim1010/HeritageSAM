@@ -1,0 +1,11 @@
+[options]
+1  two pieces of TIMBER that have pulled apart - timber on BOTH sides of the
+   space, and they no longer touch
+2  an opening that is part of the building's intended construction
+   - a door or window reveal, a ventilation slot, the space under an eave or
+     between rafters, or a regular gap repeated elsewhere in the view
+3  two timber members that are still in contact
+   - a normal joint line, seam or edge with no visible space between them
+4  a dark line or apparent gap caused by shadow, occlusion, or lighting
+   - no visible physical separation between building components
+5  none of these, or it cannot be told from these images

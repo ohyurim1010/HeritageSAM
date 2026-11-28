@@ -1,0 +1,9 @@
+[options]
+1  the covering layer is gone and a different layer beneath is exposed -
+   there is a step down at the edge of the missing area
+2  an intact plaster surface with only a superficial change
+   - discoloration, staining, or peeling paint or coating, while the plaster
+     itself remains present and continuous
+3  a surface that was never covered by plaster
+   - bare stone, brick or tile, with no sign that plaster has fallen away
+4  none of these, or it cannot be told from these images

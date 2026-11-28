@@ -1,0 +1,29 @@
+# Python 3.11.9, CUDA 13.0. Versions are the ones the reported runs used.
+#
+#   pip install -r requirements.txt
+#
+# Install torch and torchvision from the index matching your CUDA version:
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu130
+
+torch==2.11.0
+torchvision==0.26.0
+
+# SAM 3 backbone (sam3/ imports these)
+timm==1.0.26
+iopath==0.1.10
+huggingface-hub==1.14.0
+safetensors==0.8.0
+
+# data, training, inference
+numpy==2.3.5
+pycocotools==2.0.11
+pillow==12.3.0
+pyyaml==6.0.2
+tqdm==4.66.5
+
+# verifier views and evaluation
+opencv-python-headless==5.0.0.93
+scikit-image==0.26.0
+
+# verifier: OpenAI-compatible chat endpoint
+requests==2.32.3

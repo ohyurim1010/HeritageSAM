@@ -1,0 +1,20 @@
+You are given two views of the same traditional East Asian building.
+Image 1: the full photograph, for context.
+Image 2: a closer view of the same place. The candidate region is marked with a cyan bounding box.
+
+Target damage category: {class_name}
+{definition}
+
+A segmentation model predicted that the cyan-boxed candidate region
+corresponds to {class_name}.
+Evaluate whether this prediction is correct based on the images.
+
+Give an integer score from 1 to 5:
+1 = clearly incorrect
+2 = probably incorrect
+3 = uncertain
+4 = probably correct
+5 = clearly correct
+
+Answer in this exact format:
+Score: <number>

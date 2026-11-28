@@ -1,0 +1,36 @@
+You are given {n_plus_1} images of the same traditional East Asian building.
+Image 1: the full photograph, for context. Candidate locations are marked with
+yellow dots labelled C1 through C{n}.
+
+Images 2 through {n_plus_1} are zoomed views of candidates C1 through C{n},
+respectively. In each zoomed view, the candidate region is the area inside the
+cyan rectangle.
+
+Target damage class: {class_name}
+{definition}
+
+A segmentation model produced these candidate masks. For each candidate,
+estimate the IoU (intersection over union), on a scale from 0 to 100, between
+the outlined region and the true extent of the target damage at that location.
+
+A candidate scores low if the outlined region covers something that is not the
+target damage, and also if it covers only a small part of a larger area of the
+target damage. It scores high only when the outlined region and the target
+damage nearly coincide.
+
+  0    the outlined region contains none of the target damage
+ 50    the outlined region and the target damage overlap about half
+100    the outlined region coincides almost exactly with the target damage
+
+The IoU is a property of each candidate on its own, so the candidates do not
+compete with one another: several candidates in the same photograph can each
+have a high IoU, and several can each have an IoU of 0.
+
+For each candidate, first state briefly what you see, then give its score.
+
+Return JSON only:
+{
+"C1":{"reason": "<brief visual evidence>","score":<integer from 0 to 100>},
+...
+"C{n}":{"reason": "<brief visual evidence>","score":<integer from 0 to 100>}
+}

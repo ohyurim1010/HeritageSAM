@@ -1,0 +1,9 @@
+# class_key | name used in the prompt | definition
+# Shared by every ablation arm. --class-name-only drops the definition.
+
+wood_check           | wood check           | A separation within a single timber member along the wood grain.
+component_separation | component separation | A gap or opening between different timber members or components.
+wood_discoloration   | wood discoloration   | A visible color change on or beneath the wood surface.
+insect_exit_hole     | insect exit hole     | A round or oval opening left after a wood-boring insect emerges from the wood.
+plaster_crack        | plaster crack        | A visible discontinuity caused by separation through one or more plaster layers.
+plaster_loss         | plaster loss         | An area where part of the original plaster material has been lost.

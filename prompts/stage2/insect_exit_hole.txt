@@ -1,0 +1,15 @@
+[criterion]
+Where the marked thing sits - in clear timber, in a knot, near an edge -
+does not matter, and how deep it is does not matter.
+Judge only whether the marked thing goes INTO the surface or sits ON it,
+and what shape it has.
+
+[options]
+1  an opening into the timber - dark, and roughly as wide as it is long
+2  a surface mark or deposit lying on top of the surface rather than going
+   into it
+   - a pale fleck, spatter, deposit, or a mark in the paint
+3  a line rather than a hole
+   - much longer than it is wide, running on past the marked place as a crack,
+     a seam, or a grain line
+4  none of these, or it cannot be told from these images

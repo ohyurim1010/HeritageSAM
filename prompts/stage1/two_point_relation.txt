@@ -1,0 +1,16 @@
+You are given two views of the same traditional East Asian building.
+Image 1: the full photograph, for context.
+Image 2: a closer view of the same place.
+Two points, A and B, are marked with yellow dots in both images.
+
+For each point, identify the architectural component on which it lies.
+Then determine whether A and B lie on the SAME continuous architectural component,
+or on two DIFFERENT architectural components that meet or abut at this location.
+
+Return JSON only:
+{
+"A_component":"...",
+"B_component":"...",
+"same_continuous_component":"yes|no|uncertain",
+"reason": "<brief visual evidence>"
+}

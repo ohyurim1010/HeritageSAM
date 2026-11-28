@@ -1,0 +1,10 @@
+You are given two views of the same traditional East Asian building.
+Image 1: the full photograph, for context.
+Image 2: a closer view of the same place. The candidate region is marked with a cyan bounding box.
+
+Target damage category: {class_name}
+{definition}
+
+Is there {class_name} in the region shown?
+
+Answer with only one word: Yes or No.

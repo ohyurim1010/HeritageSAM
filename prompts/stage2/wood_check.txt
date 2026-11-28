@@ -1,0 +1,12 @@
+[options]
+1  the timber is parted - a gap you can see into, running with the grain,
+   beginning and ending within ONE piece of timber
+   - a line lying within one piece and opening into it counts, however faint
+2  a joint, seam, or gap between separate timber members
+   - a board edge, a connection seam, a corner where two members cross,
+     or a panel boundary
+   - not a separation within a single timber member
+3  wood grain, staining, or a painted line with no visible opening
+   - a line-like appearance on the timber surface, but no actual gap or
+     separation
+4  none of these, or it cannot be told from these images
